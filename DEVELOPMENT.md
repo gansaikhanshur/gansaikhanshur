@@ -28,7 +28,7 @@ Navigation order: Home → Resume → Personal Projects → Rankings → Contact
 | --- | --- |
 | `/` | Typography-only hero, greeting scramble on entry/refresh/hover, and section links |
 | `/resume` | Embedded original PDF and PDF/DOCX download dropdown |
-| `/projects` | Neural Edge AI, Planorama, and Forklore |
+| `/projects` | Outtempo, AgentNative (Midnight Technologies), Planorama, and Forklore |
 | `/rankings` | Seven categories with three ranked slots and pixel transitions |
 | `/contact` | GitHub/LinkedIn links and a copy-to-clipboard email button |
 
@@ -41,39 +41,34 @@ Category order is Books, Video Games, Movies, TV Shows, Anime, Animated Films,
 and Animated Shows. Each ranking category has a typed tuple of three picks.
 All supplied rankings are populated, including Why We Sleep as the third book.
 Null entries show “Still deciding.” Each pick has a title, optional note, and an
-`artwork` array containing `{ src, alt, sourceUrl }` for each image. Notes should
-be supplied by the owner or factual labels, not invented opinions.
-
-Each category has a `notesPrompt` defining its popup link label and placeholder
-sections as a fallback. All 21 current picks have owner-supplied reviews in
-`notes`, preserved word for word. Books uses “Book Review” as its popup link
-label. A pick’s optional `notesLabel` overrides its category’s label; each
-anime has its own label. Video Games supports clicking “Press X to Expand” or
-pressing X while its selection is settled. Typing, modifier shortcuts, repeated
-keys, and open dialogs do not trigger the shortcut. To replace the placeholder for one item, add
-`notes: [{ heading: "Your heading", body: "Your text" }]` to that pick. The
-notes popup supports a close button, Escape, backdrop dismissal, contained
-keyboard focus, and returning focus to its trigger. Do not invent quotes or
-personal opinions.
+`artwork` array containing `{ src, alt, sourceUrl }` for each image. Optional
+notes are short factual labels (author, year, season), not invented opinions.
+Rankings show only the title, optional note, and artwork; there are no review
+popups or per-pick descriptions.
 
 Cover/poster images are stored in `public/images/rankings/`, served through
 `next/image`, and displayed without cropping. Source links and original image
-URLs are recorded in `sources.json` alongside the assets. The Last of Us Parts
-I & II and Arcane Seasons 1 & 2 each share an entry with two covers. JoJo artwork
-is Stardust Crusaders. Movies are Perfect Days, Joker (2019), and Interstellar.
-Animated Films are Your Name, Coraline, and Kiki’s Delivery Service; Animated
-Shows ends with Love, Death & Robots. Orb: On the Movements of the Earth is the
-third anime pick. Zen uses the owner-selected ThriftBooks cover, and Breaking
-Bad uses the supplied eBay poster. Source records remain in the repository;
-visitor-facing artwork source links are replaced by the personal-notes popups. The pixel curtain waits for
+URLs are recorded in `sources.json` alongside the assets. Arcane Seasons 1 & 2
+share an entry with two covers. JoJo artwork is Stardust Crusaders. Video Games
+are Dota 2, Deadlock, and Clair Obscur: Expedition 33. Movies are Perfect Days,
+Joker (2019), and Interstellar. Animated Films are Wildwood, Your Name, and
+Coraline. Animated Shows are Arcane, Cyberpunk: Edgerunners, and Over the Garden
+Wall. Orb: On the Movements of the Earth is the third anime pick. Zen uses the
+owner-selected ThriftBooks cover, and Breaking Bad uses the supplied eBay poster.
+Source records remain in the repository; artwork source links are not shown to
+visitors. The pixel curtain waits for
 the new image to decode before revealing it. Curtain tiles use three CSS color
 variables inherited from the displayed category, matching the panel palette.
 Changing categories blends these shades at the content swap; changing ranks
 within a category keeps its palette. Reduced motion disables the transition.
 
-Neural Edge AI’s project-card background is the owner-supplied brand image,
-optimized at `public/images/projects/neural-edge.webp` and displayed without
-cropping its embedded text.
+Each project defines an `id` and a `visual`: either an image or a list of
+offset name cards. Outtempo (formerly Neural Edge AI, `https://outtempo.com`)
+uses the owner-supplied dark website hero from its brand kit, optimized at
+`public/images/projects/outtempo.webp` and displayed without cropping.
+AgentNative is Midnight Technologies’ product (`https://midn1ght.tech`); its
+description is owner-supplied. Its card art and the
+AI skills & tools card art are CSS name cards defined in the content file.
 
 The contact details are supplied by the owner. The email row copies the address
 with the browser Clipboard API instead of opening a mail app. Its copy icon

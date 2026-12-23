@@ -36,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <span>
               © {new Date().getFullYear()} {profile.name}
             </span>
-            <span>Always Leveling Up. Choose Quality.</span>
+            <span>Build With Care. Choose Quality.</span>
             <Link href="/contact">
               Let’s connect <span aria-hidden="true">↗</span>
             </Link>

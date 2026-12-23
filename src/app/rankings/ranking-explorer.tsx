@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
 import { rankings } from "@/content/site";
 import Image from "next/image";
-import { RankingNotes } from "./ranking-notes";
 
 export function RankingExplorer() {
   const [selection, setSelection] = useState({ category: 0, rank: 0 });
@@ -197,15 +196,6 @@ export function RankingExplorer() {
                       </figure>
                     ))}
                   </div>
-                  <RankingNotes
-                    key={pick.title}
-                    pick={pick}
-                    category={category}
-                    shortcutEnabled={
-                      pending.category === selection.category &&
-                      pending.rank === selection.rank
-                    }
-                  />
                 </div>
               )}
             </div>

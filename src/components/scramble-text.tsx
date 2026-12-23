@@ -40,11 +40,12 @@ export function ScrambleText({ text }: { text: string }) {
     return () => cancelAnimationFrame(frame.current);
   }, [scramble]);
   return (
-    <span className="scramble-text" onMouseEnter={scramble}>
+    <span className="scramble-text">
       <span className="sr-only">{text}</span>
       <span aria-hidden="true">
         {text.split("\n").map((line, index) => (
-          <span className="scramble-line" key={index}>
+          // Each line replays on entry, so moving between lines retriggers it.
+          <span className="scramble-line" key={index} onMouseEnter={scramble}>
             <span className="scramble-measure">{line}</span>
             <span className="scramble-display">
               {display.split("\n")[index]}
