@@ -121,9 +121,9 @@ in the Vercel project `gansaikhan-shurs-projects/gansaikhanshur`. The selected
 hosting setup connects it to `gansaikhanshur/gansaikhanshur` on GitHub, with
 `main` as the production branch and other branches used for previews.
 
-The initial deployment was made through the CLI. The GitHub connection still
-requires repository access in the Vercel GitHub app; automatic deployments are
-not active until that connection succeeds. To deploy production manually from
+The initial deployment was made through the CLI. The Vercel GitHub connection
+is now active: pull requests get preview deployments automatically and merges
+to `main` deploy production. To deploy production manually from
 `main`, run `vercel deploy --prod --yes` after the quality checks pass.
 
 To connect through the dashboard, import the repository at

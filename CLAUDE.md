@@ -187,7 +187,7 @@ are in `DEVELOPMENT.md`; keep local `.vercel/` configuration out of Git.
 GitHub Pages is not configured.
 
 The live site is `https://gansaikhanshur.vercel.app`, hosted in the Vercel project
-`gansaikhan-shurs-projects/gansaikhanshur`. CLI deployment is working; the GitHub
-app repository connection still needs authorization before automatic deployments
-are active. Use an explicit preview target for previews and deploy production
-from `main`.
+`gansaikhan-shurs-projects/gansaikhanshur`. The GitHub connection is active: pull
+requests get automatic preview deployments, and merges to `main` deploy
+production. CLI deployment also works; use an explicit preview target for
+manual previews.
