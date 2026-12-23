@@ -20,15 +20,15 @@ Implemented sections include:
 
 - Home with a typography-only hero and an oversized two-line greeting that scrambles on entry, refresh, and hover;
 - Resume with an embedded PDF viewer and PDF/DOCX download menu;
-- Personal Projects featuring Neural Edge AI and AI skills/tools (Planorama and Forklore);
+- Personal Projects featuring Outtempo, AgentNative (Midnight Technologies), and AI skills/tools (Planorama and Forklore);
 - Rankings with seven categories, three picks each, and pixel curtain transitions;
 - Contact with the owner's supplied GitHub/LinkedIn links and a copyable public email.
 
 The first visual implementation is complete. Rankings contain the owner’s supplied
-picks and locally stored artwork, including Why We Sleep as the third book. Each populated
-pick has a category-specific notes dialog containing the owner’s supplied review,
-preserved word for word. Updated PDF and DOCX resume files are supplied, with the
-PDF embedded and both downloadable.
+picks and locally stored artwork, including Why We Sleep as the third book. Rankings
+show only titles, optional factual notes, and artwork; the owner removed the review
+dialogs and does not want per-pick descriptions. Updated PDF and DOCX resume files
+(January 2027 version) are supplied, with the PDF embedded and both downloadable.
 Planorama links to `https://github.com/gansaikhanshur/planorama`;
 Forklore is labeled in development.
 Do not invent personal content, project capabilities, or resume details.
@@ -51,7 +51,7 @@ unless a concrete requirement calls for it.
 | --- | --- |
 | `/` | Home and introduction |
 | `/resume` | Original PDF viewer and available PDF/DOCX downloads |
-| `/projects` | Neural Edge AI and AI skills/tools |
+| `/projects` | Outtempo, AgentNative, and AI skills/tools |
 | `/rankings` | Books, Video Games, Movies, TV Shows, Anime, Animated Films, and Animated Shows |
 | `/contact` | GitHub, LinkedIn, and email |
 
@@ -68,7 +68,7 @@ public/
   fonts/             Self-hosted DM Sans and Space Grotesk, with OFL licenses
   resume/            Original resume.pdf and resume.docx supplied by the owner
   images/rankings/   Optimized covers/posters and source records
-  images/projects/   Owner-supplied Neural Edge AI background artwork
+  images/projects/   Owner-supplied Outtempo background artwork
 src/
   app/               Shared layout, global styles, home, and favicon
     contact/         Contact page and client-side email copy control
@@ -92,24 +92,21 @@ without restructuring page components.
   “Still deciding” state. Each category has exactly three ordered slots.
   Supplied picks have a title, optional factual note, and local artwork with alt
   text and source metadata. Do not invent personal reasons for rankings.
-- Each category defines a `notesPrompt` with a link label and placeholder sections.
-  Books uses “Book Review” as its notes button label. All 21 current picks contain
-  owner-supplied reviews; preserve their wording and punctuation when updating them.
-  Add `notes: [{ heading, body }]` to an individual pick to supply its real notes.
-  Optional `notesLabel` overrides the category button label (used for each anime).
-  Video Games uses “Press X to Expand” and accepts X while the displayed selection
-  is settled. The shortcut ignores typing, modifiers, repeats, and open dialogs.
-  Dialogs use native `<dialog>` for focus containment, Escape dismissal, and focus
-  return; a close button and backdrop click also dismiss them. Artwork-source
-  links are hidden from the UI; source records remain in the repository.
-- The Last of Us Parts I & II and Arcane Seasons 1 & 2 each share one ranked slot
-  with two covers. JoJo uses Stardust Crusaders/Jotaro artwork. Anime’s third pick
-  is Orb: On the Movements of the Earth. Movies are Perfect Days, Joker (2019),
-  and Interstellar; Animated Films are Your Name, Coraline, and Kiki’s Delivery
-  Service. Animated Shows ends with Love, Death & Robots. Zen and Breaking Bad
-  use owner-selected artwork.
-- Neural Edge AI uses the owner-supplied brand image as its project-card background,
-  fitted without cropping so its embedded wordmark and tagline remain visible.
+- Rankings have no notes, reviews, or descriptions; do not reintroduce a notes
+  dialog or a “Press X” shortcut unless the owner asks.
+- Arcane Seasons 1 & 2 share one ranked slot with two covers. JoJo uses
+  Stardust Crusaders/Jotaro artwork. Anime’s third pick is Orb: On the Movements
+  of the Earth. Video Games are Dota 2, Deadlock, and Clair Obscur: Expedition 33.
+  Movies are Perfect Days, Joker (2019), and Interstellar; Animated Films are
+  Wildwood, Your Name, and Coraline. Animated Shows are Arcane, Cyberpunk:
+  Edgerunners, and Over the Garden Wall. Zen and Breaking Bad use owner-selected
+  artwork. Artwork-source links are hidden from the UI; source records remain in
+  the repository.
+- Projects are ordered Outtempo, AgentNative, AI skills & tools. Each has an `id`
+  and a `visual` (image or CSS name cards). Outtempo is the rebranded Neural Edge
+  AI (`https://outtempo.com`); its card uses the owner-supplied dark website hero,
+  fitted without cropping. AgentNative is a product of the owner’s company
+  Midnight Technologies (`https://midn1ght.tech`); its description is owner-supplied.
 - Ranking artwork uses `next/image`, preserves poster proportions, and reveals
   beneath the pixel curtain after image decoding. Sources are recorded in
   `public/images/rankings/sources.json`. Keep attribution when replacing assets.
@@ -122,6 +119,7 @@ without restructuring page components.
   message. Unavailable files are not offered.
 - The header displays the owner’s name without a monogram. The home hero uses
   typography only: the pixel graphic, experiment labels, and caption are removed.
+  The greeting reads “Hello, world. I’m Khan.” using `profile.preferredName`.
   The greeting occupies the full hero width with responsive type and spacing;
   its scramble is the home page’s main animation.
 - The Contact email row is a button that copies the address using the Clipboard
@@ -189,7 +187,7 @@ are in `DEVELOPMENT.md`; keep local `.vercel/` configuration out of Git.
 GitHub Pages is not configured.
 
 The live site is `https://gansaikhanshur.vercel.app`, hosted in the Vercel project
-`gansaikhan-shurs-projects/gansaikhanshur`. CLI deployment is working; the GitHub
-app repository connection still needs authorization before automatic deployments
-are active. Use an explicit preview target for previews and deploy production
-from `main`.
+`gansaikhan-shurs-projects/gansaikhanshur`. The GitHub connection is active: pull
+requests get automatic preview deployments, and merges to `main` deploy
+production. CLI deployment also works; use an explicit preview target for
+manual previews.

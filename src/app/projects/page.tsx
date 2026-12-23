@@ -5,7 +5,7 @@ import { projects } from "@/content/site";
 export const metadata: Metadata = {
   title: "Personal Projects",
   description:
-    "Personal projects by Gansaikhan Shur: Neural Edge AI and AI skills and tools, including Planorama and Forklore.",
+    "Personal projects by Gansaikhan Shur: Outtempo, AgentNative by Midnight Technologies, and AI skills and tools, including Planorama and Forklore.",
 };
 
 export default function ProjectsPage() {
@@ -27,15 +27,15 @@ export default function ProjectsPage() {
         </p>
       </div>
       <div className="project-list">
-        {projects.map((project, index) => (
-          <article className="project-card" key={project.name}>
+        {projects.map((project) => (
+          <article className="project-card" key={project.id}>
             <div
-              className={`project-visual project-visual-${index}`}
+              className={`project-visual project-visual-${project.id}`}
               aria-hidden="true"
             >
-              {index === 0 ? (
+              {project.visual.kind === "image" ? (
                 <Image
-                  src="/images/projects/neural-edge.webp"
+                  src={project.visual.src}
                   alt=""
                   fill
                   sizes="(max-width: 1000px) 100vw, 50vw"
@@ -43,12 +43,12 @@ export default function ProjectsPage() {
                 />
               ) : (
                 <div className="tools-art">
-                  <span>
-                    planorama<span>↗</span>
-                  </span>
-                  <span>
-                    forklore<span>⌘</span>
-                  </span>
+                  {project.visual.cards.map((card) => (
+                    <span key={card.label}>
+                      {card.label}
+                      <span>{card.mark}</span>
+                    </span>
+                  ))}
                 </div>
               )}
             </div>

@@ -54,34 +54,6 @@
     "height": 366
   },
   {
-    "key": "last-of-us-1",
-    "title": "The Last of Us Part I",
-    "description": "2022 video game",
-    "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I",
-    "image": {
-      "source": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Last_of_Us_Part_I_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 280,
-      "height": 354
-    },
-    "localFile": "last-of-us-1.webp",
-    "width": 280,
-    "height": 354
-  },
-  {
-    "key": "last-of-us-2",
-    "title": "The Last of Us Part II",
-    "description": "2020 video game",
-    "source": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
-    "image": {
-      "source": "https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "width": 273,
-      "height": 365
-    },
-    "localFile": "last-of-us-2.webp",
-    "width": 273,
-    "height": 365
-  },
-  {
     "key": "perfect-days",
     "title": "Perfect Days",
     "description": "2023 film by Wim Wenders",
@@ -203,17 +175,6 @@
     "height": 900
   },
   {
-    "key": "kiki",
-    "title": "Kiki’s Delivery Service",
-    "source": "https://www.movieposters.com/products/kikis-delivery-service-mpw-128737",
-    "image": {
-      "source": "https://www.movieposters.com/cdn/shop/products/Kikisdeliveryservice_1024x1024.jpg?v=1762968201"
-    },
-    "localFile": "kiki.webp",
-    "width": 500,
-    "height": 773
-  },
-  {
     "key": "why-we-sleep",
     "title": "Why We Sleep",
     "source": "https://www.simonandschuster.com/books/Why-We-Sleep/Matthew-Walker/9781501144325",
@@ -258,17 +219,6 @@
     "height": 900
   },
   {
-    "key": "love-death-robots",
-    "title": "Love, Death & Robots",
-    "source": "https://www.tvmaze.com/shows/40329/love-death-robots",
-    "image": {
-      "source": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253559.jpg"
-    },
-    "localFile": "love-death-robots.webp",
-    "width": 607,
-    "height": 900
-  },
-  {
     "key": "breaking-bad-selected",
     "title": "Breaking Bad",
     "source": "https://i.ebayimg.com/images/g/Y8gAAOSwq79kBnnW/s-l1200.jpg",
@@ -278,5 +228,47 @@
     "localFile": "breaking-bad-selected.webp",
     "width": 720,
     "height": 900
+  },
+  {
+    "key": "deadlock",
+    "title": "Deadlock",
+    "description": "Video game by Valve",
+    "source": "https://en.wikipedia.org/wiki/Deadlock_(video_game)",
+    "image": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/0/0c/Deadlock_box_art_cover%2C_%27Old_Gods%2C_New_Blood%27_update.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 258,
+      "height": 387
+    },
+    "localFile": "deadlock.webp",
+    "width": 258,
+    "height": 387
+  },
+  {
+    "key": "wildwood",
+    "title": "Wildwood",
+    "description": "2026 animated film by Travis Knight",
+    "source": "https://en.wikipedia.org/wiki/Wildwood_(film)",
+    "image": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/a/aa/Wildwood_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 260,
+      "height": 385
+    },
+    "localFile": "wildwood.webp",
+    "width": 260,
+    "height": 385
+  },
+  {
+    "key": "over-the-garden-wall",
+    "title": "Over the Garden Wall",
+    "description": "American animated television miniseries",
+    "source": "https://en.wikipedia.org/wiki/Over_the_Garden_Wall",
+    "image": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/8/82/Over_the_Garden_Wall_%28animated_miniseries%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 257,
+      "height": 386
+    },
+    "localFile": "over-the-garden-wall.webp",
+    "width": 257,
+    "height": 386
   }
 ]

@@ -14,7 +14,9 @@ export default function Home() {
             WELCOME TO MY CORNER OF THE INTERNET
           </p>
           <h1 id="welcome">
-            <ScrambleText text={`Hello, world.\nI’m ${profile.firstName}.`} />
+            <ScrambleText
+              text={`Hello, world.\nI’m ${profile.preferredName}.`}
+            />
           </h1>
           <p className="hero-description">
             A place for the things I build,
@@ -37,7 +39,7 @@ export default function Home() {
           <h2>
             Made of ideas.<span aria-hidden="true">↗</span>
           </h2>
-          <p>Neural Edge AI, Planorama, Forklore, and more..</p>
+          <p>Outtempo, AgentNative, Planorama, Forklore, and more.</p>
         </Link>
         <Link href="/rankings" className="index-item">
           <span className="eyebrow">02 / THE PERSONAL SIDE</span>
